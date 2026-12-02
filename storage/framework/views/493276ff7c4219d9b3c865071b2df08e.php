@@ -1,4 +1,4 @@
-<?php $__env->startSection('titulo', 'carta'); ?>
+<?php $__env->startSection('titulo', 'Horario'); ?>
 
 <?php $__env->startSection('contenido'); ?>
 

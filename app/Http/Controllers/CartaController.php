@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Classes\Carta;
 use Illuminate\Http\Request;
 
 class CartaController extends Controller
@@ -9,13 +10,13 @@ class CartaController extends Controller
     // Queremos que salga la carta
     public function index() {
         return view('carta.index', [
-            'productos' => $this->carta()
+            'productos' => Carta::carta()
         ]);
     }
 
 public function view($codigo) {
  // Todo esto sustituye a return view('carta.view', ['producto' => ['codigo' => 'A', 'nombre'=> "café solo", 'precio' => 1.20]]);
-    $productos = $this->carta();
+    $productos = Carta::carta(); //Llamo a funcion de la clase carta
     $resultado = [];
 
     foreach ($productos as $producto) {
@@ -35,6 +36,8 @@ public function view($codigo) {
    abort(404, 'Producto no hallado');
 }
     // Esto nunca deberia crearse aquí pero imita la BD
+    // Esta funcion es privada. la vamos a necesitar en pedidos
+    /*
     private function carta() : array {
         return [
             ["codigo"=>'A', "nombre" => "Cafe solo",        "precio" => 1.20],
@@ -43,4 +46,5 @@ public function view($codigo) {
             ["codigo"=>'D', "nombre" => "Agua",             "precio" => 1.00]
         ];
     }
+        */
 }
