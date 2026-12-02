@@ -1,3 +1,26 @@
+# 📚 Ejemplo de Arquitectura MVC (Proyecto de Clase)
+
+> ⚠️ **Nota:** Este repositorio se ha subido completo y "en sucio" con fines exclusivamente educativos. Contiene archivos de prueba, configuraciones locales y código sin refactorizar utilizado durante la explicación en clase.
+
+## 🎯 Objetivo del proyecto
+El propósito de este repositorio es mostrar de forma sencilla y práctica cómo se separa la lógica de una aplicación utilizando el patrón **Modelo-Vista-Controlador (MVC)**.
+
+## 📂 Estructura básica del proyecto
+* **`/models` (Modelo):** Gestión de los datos y la lógica de negocio.
+* **`/views` (Vista):** Interfaz de usuario y presentación de la información.
+* **`/controllers` (Controlador):** Intermediario que recibe las peticiones del usuario, consulta al modelo y actualiza la vista.
+* *(Otros archivos)*: Configuraciones de entorno, dependencias o pruebas realizadas en directo.
+
+## 🚀 Cómo ejecutarlo en local
+
+1. **Clona el repositorio:**
+   ```bash
+   git clone [https://github.com/tu-usuario/nombre-del-repo.git](https://github.com/tu-usuario/nombre-del-repo.git)
+
+
+__________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
